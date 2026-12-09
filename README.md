@@ -13,6 +13,7 @@
 - [Ejecución](#ejecución)
 - [Documentación](#documentación)
 - [Estado del proyecto](#estado-del-proyecto)
+- [Próximas mejoras](#próximas-mejoras)
 - [Datos del estudiante](#datos-del-estudiante)
 
 ## Descripción
@@ -58,6 +59,11 @@ python3 promedios.py
 - [x] Evidencia del funcionamiento
 - [ ] Validación de datos ingresados
 - [ ] Permitir un número variable de notas
+
+## Próximas mejoras
+- Validar que las notas ingresadas sean numéricas y estén entre 0 y 100.
+- Permitir calcular el promedio de una cantidad variable de notas.
+- Guardar los resultados en un archivo de texto.
 
 ## Datos del estudiante
 Nombre: Jhonatan Javier Calderon Ordoñez
